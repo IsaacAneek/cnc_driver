@@ -1,0 +1,1486 @@
+{
+  "design_info": {
+    "name": "fsdfgdfg",
+    "version": "1.0",
+    "date": "2026-06-24"
+  },
+  "components": [
+    {
+      "designator": "FRAM",
+      "package": "",
+      "part_number": "FM24CL16BG",
+      "pins": []
+    }
+  ],
+  "nets": [
+    {
+      "name": "N$1",
+      "numeric_name": "N$1",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_1_1",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_1",
+              "x": 1931.0088682017285,
+              "y": -502.61037805191495
+            },
+            {
+              "type": "via",
+              "ref": "via_2",
+              "x": 1937.4389682017281,
+              "y": -682.5098780519152
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$10",
+      "numeric_name": "N$10",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_10_9",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_9",
+              "x": 2225.052268201729,
+              "y": -189.1070780519142
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$11",
+      "numeric_name": "N$11",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_11_10",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_10",
+              "x": 2323.2889682017276,
+              "y": -193.57237805191403
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$12",
+      "numeric_name": "N$12",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_12_11",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_11",
+              "x": 2374.6400682017265,
+              "y": -412.37237805191467
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$13",
+      "numeric_name": "N$13",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_13_12",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_12",
+              "x": 1932.8339389117527,
+              "y": -321.46826244855924
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$14",
+      "numeric_name": "N$14",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_14_13",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_13",
+              "x": 1489.4290389117507,
+              "y": -342.9016624485596
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$15",
+      "numeric_name": "N$15",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_15_14",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_14",
+              "x": 1466.8878603109272,
+              "y": 373.5270315157752
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$16",
+      "numeric_name": "N$16",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_16_15",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_15",
+              "x": 1486.981760310927,
+              "y": 210.0968315157752
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$17",
+      "numeric_name": "N$17",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_17_16",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_16",
+              "x": 1529.8487603109281,
+              "y": 311.9057315157752
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$18",
+      "numeric_name": "N$18",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_18_17",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_17",
+              "x": 1531.1882603109282,
+              "y": 101.58983151577536
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$19",
+      "numeric_name": "N$19",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_19_18",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_18",
+              "x": 1491.0005603109269,
+              "y": 57.383331515775126
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$2",
+      "numeric_name": "N$2",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_2_42",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_42",
+              "x": 2367.5556598765434,
+              "y": -28.784812082761732
+            },
+            {
+              "type": "via",
+              "ref": "via_28",
+              "x": 1224.4217603109275,
+              "y": -174.3660684842248
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$20",
+      "numeric_name": "N$20",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_20_19",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_19",
+              "x": 1420.0021603109274,
+              "y": 98.91063151577532
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$21",
+      "numeric_name": "N$21",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_21_20",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_20",
+              "x": 1420.0021603109274,
+              "y": 214.11553151577505
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$22",
+      "numeric_name": "N$22",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_22_21",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_21",
+              "x": 1418.6625603109271,
+              "y": 419.073131515775
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$23",
+      "numeric_name": "N$23",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_23_22",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_22",
+              "x": 1377.1352603109274,
+              "y": 467.29843151577506
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$24",
+      "numeric_name": "N$24",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_24_23",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_23",
+              "x": 1375.7956603109271,
+              "y": 524.9008315157753
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$25",
+      "numeric_name": "N$25",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_25_24",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_24",
+              "x": 1576.7344603109289,
+              "y": 528.9196315157751
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$26",
+      "numeric_name": "N$26",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_26_25",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_25",
+              "x": 1575.3948603109286,
+              "y": 599.918031515775
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$27",
+      "numeric_name": "N$27",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_27_26",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_26",
+              "x": 1531.1882603109282,
+              "y": -107.3864684842249
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$28",
+      "numeric_name": "N$28",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_28_27",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_27",
+              "x": 1406.606260310927,
+              "y": -103.36776848422528
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$29",
+      "numeric_name": "N$29",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_29_30",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_30",
+              "x": 1966.5663603109288,
+              "y": 658.3564315157751
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$3",
+      "numeric_name": "N$3",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_3_43",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_43",
+              "x": 2177.796883744857,
+              "y": -253.2310655807039
+            },
+            {
+              "type": "via",
+              "ref": "via_29",
+              "x": 1272.1219603109269,
+              "y": -218.95846848422457
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$30",
+      "numeric_name": "N$30",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_30_31",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_31",
+              "x": 2052.2145603109293,
+              "y": 584.2823315157748
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$31",
+      "numeric_name": "N$31",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_31_32",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_32",
+              "x": 2221.19606031093,
+              "y": 734.7452315157748
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$32",
+      "numeric_name": "N$32",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_32_33",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_33",
+              "x": 1971.1960603109292,
+              "y": 808.819331515775
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$33",
+      "numeric_name": "N$33",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_33_34",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_34",
+              "x": 1966.5663603109288,
+              "y": 737.0601315157751
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$34",
+      "numeric_name": "N$34",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_34_35",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_35",
+              "x": 1862.3997603109283,
+              "y": 762.5230315157751
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$35",
+      "numeric_name": "N$35",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_35_36",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_36",
+              "x": 706.7284603109279,
+              "y": 646.8787315157751
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$36",
+      "numeric_name": "N$36",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_36_37",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_37",
+              "x": 760.7407603109286,
+              "y": 396.1071315157751
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$37",
+      "numeric_name": "N$37",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_37_38",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_38",
+              "x": 2308.8088899405584,
+              "y": 486.6546265775037
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$38",
+      "numeric_name": "N$38",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_38_39",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_39",
+              "x": 2673.177906950159,
+              "y": 611.2366918724279
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$39",
+      "numeric_name": "N$39",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_39_40",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_40",
+              "x": 3207.6750730681306,
+              "y": 454.5044508573387
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$4",
+      "numeric_name": "N$4",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_4_3",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_3",
+              "x": 1675.5337682017278,
+              "y": -434.78827805191463
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$40",
+      "numeric_name": "N$40",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_40_41",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_41",
+              "x": 3496.394302834937,
+              "y": 654.1747352194789
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$41",
+      "numeric_name": "N$41",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_41_44",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_44",
+              "x": 2474.0333458619116,
+              "y": -27.198883939185976
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$42",
+      "numeric_name": "N$42",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_42_45",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_45",
+              "x": 1711.698850800183,
+              "y": 861.302569147234
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$43",
+      "numeric_name": "N$43",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_43_46",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_46",
+              "x": 1769.5692508001837,
+              "y": 882.5216691472338
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$44",
+      "numeric_name": "N$44",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_44_47",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_47",
+              "x": 1638.3963508001832,
+              "y": 843.9413691472337
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$45",
+      "numeric_name": "N$45",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_45_48",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_48",
+              "x": 1676.9766508001828,
+              "y": 1007.9074691472338
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$46",
+      "numeric_name": "N$46",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_46_49",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_49",
+              "x": 1703.9827508001833,
+              "y": 735.9167691472335
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$47",
+      "numeric_name": "N$47",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_47_50",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_50",
+              "x": 1705.9118508001836,
+              "y": 654.8981691472336
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$48",
+      "numeric_name": "N$48",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_48_51",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_51",
+              "x": 1653.8284508001832,
+              "y": 697.3364691472339
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$49",
+      "numeric_name": "N$49",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_49_52",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_52",
+              "x": 2139.9395508001835,
+              "y": 996.333369147234
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$5",
+      "numeric_name": "N$5",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_5_4",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_4",
+              "x": 2055.5492682017284,
+              "y": -700.9919780519153
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$50",
+      "numeric_name": "N$50",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_50_53",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_53",
+              "x": 2278.8284508001843,
+              "y": 865.1605691472337
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$51",
+      "numeric_name": "N$51",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_51_54",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_54",
+              "x": 2280.7574508001844,
+              "y": 728.2006691472338
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$52",
+      "numeric_name": "N$52",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_52_55",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_55",
+              "x": 2467.8716508001835,
+              "y": 726.2716691472338
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$53",
+      "numeric_name": "N$53",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_53_56",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_56",
+              "x": 1024.5800524005492,
+              "y": 864.0438750342937
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$54",
+      "numeric_name": "N$54",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_54_57",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_57",
+              "x": 957.6004524005496,
+              "y": 802.4226750342937
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$55",
+      "numeric_name": "N$55",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_55_58",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_58",
+              "x": 984.3922524005495,
+              "y": 912.2691750342938
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$56",
+      "numeric_name": "N$56",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_56_59",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_59",
+              "x": 1032.6175524005496,
+              "y": 957.8153750342938
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$57",
+      "numeric_name": "N$57",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_57_60",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_60",
+              "x": 758.0012524005492,
+              "y": 858.6855750342938
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$58",
+      "numeric_name": "N$58",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_58_61",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_61",
+              "x": 802.2077524005492,
+              "y": 980.5883750342939
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$6",
+      "numeric_name": "N$6",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_6_5",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_5",
+              "x": 2178.1665682017283,
+              "y": -426.884678051915
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$7",
+      "numeric_name": "N$7",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_7_6",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_6",
+              "x": 2056.486968201728,
+              "y": -330.8805780519144
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$8",
+      "numeric_name": "N$8",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_8_7",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_7",
+              "x": 2035.2767682017284,
+              "y": -386.69687805191484
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$9",
+      "numeric_name": "N$9",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_9_8",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_8",
+              "x": 1978.344068201728,
+              "y": -379.9989780519147
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    }
+  ],
+  "test_points": []
+}

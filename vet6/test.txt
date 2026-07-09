@@ -1,0 +1,24 @@
+    char msg[] = "Hello World\n";
+    HAL_UART_Transmit(&huart3, msg, sizeof(msg) - 1, 100);
+
+    // Blink an onboard LED or just wait 1 second
+    HAL_Delay(1000);
+
+  UART_HandleTypeDef huart3;
+  huart3.Instance = USART3;
+  huart3.Init.BaudRate = 115200;
+  huart3.Init.WordLength = UART_WORDLENGTH_8B;
+  huart3.Init.StopBits = UART_STOPBITS_1;
+  huart3.Init.Parity = UART_PARITY_NONE;
+  huart3.Init.Mode = UART_MODE_TX_RX;
+  huart3.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+  huart3.Init.OverSampling = UART_OVERSAMPLING_16;
+  if (HAL_UART_Init(&huart3) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  char msg[] = "Hello World\n";
+  HAL_UART_Transmit(&huart3, msg, sizeof(msg) - 1, 100);
+
+  // Blink an onboard LED or just wait 1 second
+  HAL_Delay(1000);
